@@ -1,0 +1,17 @@
+[tool.poetry]
+name = "weather-predictor"
+version = "0.1.0"
+description = "A simple weather prediction simulator"
+authors = ["Your Name <your.email@example.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.8"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.0.0"
+pytest-html = "^3.2.0"
+pytest-cov = "^4.0.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

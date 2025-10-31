@@ -1,0 +1,46 @@
+environments:
+  dev:
+    api_key: dev_key_123
+    base_url: https://dev.example.com
+  prod:
+    api_key: prod_key_789
+    base_url: https://example.com
+  test:
+    api_key: test_key_456
+    base_url: https://test.example.com
+global:
+  retry_count: 3
+  supported_browsers:
+  - chrome
+  - firefox
+  - edge
+  timeout: 30
+test_cases:
+  compatibility_test:
+    estimated_time: 3600
+    name: 兼容性测试
+    priority: low
+  regression_test:
+    estimated_time: 1800
+    name: 回归测试
+    priority: medium
+  smoke_test:
+    estimated_time: 300
+    name: 冒烟测试
+    priority: high
+users:
+  admin_user:
+    email: admin@example.com
+    password: admin123
+    role: administrator
+    username: admin
+  standard_user:
+    email: user@example.com
+    password: user123
+    role: user
+    username: user
+  test_user:
+    email: test@example.com
+    password: test123
+    role: tester
+    username: test

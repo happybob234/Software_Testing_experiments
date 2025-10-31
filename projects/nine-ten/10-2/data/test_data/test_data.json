@@ -1,0 +1,62 @@
+{
+  "global": {
+    "timeout": 30,
+    "retry_count": 3,
+    "supported_browsers": [
+      "chrome",
+      "firefox",
+      "edge"
+    ]
+  },
+  "users": {
+    "admin_user": {
+      "username": "admin",
+      "password": "admin123",
+      "email": "admin@example.com",
+      "role": "administrator"
+    },
+    "standard_user": {
+      "username": "user",
+      "password": "user123",
+      "email": "user@example.com",
+      "role": "user"
+    },
+    "test_user": {
+      "username": "test",
+      "password": "test123",
+      "email": "test@example.com",
+      "role": "tester"
+    }
+  },
+  "test_cases": {
+    "smoke_test": {
+      "name": "冒烟测试",
+      "priority": "high",
+      "estimated_time": 300
+    },
+    "regression_test": {
+      "name": "回归测试",
+      "priority": "medium",
+      "estimated_time": 1800
+    },
+    "compatibility_test": {
+      "name": "兼容性测试",
+      "priority": "low",
+      "estimated_time": 3600
+    }
+  },
+  "environments": {
+    "dev": {
+      "base_url": "https://dev.example.com",
+      "api_key": "dev_key_123"
+    },
+    "test": {
+      "base_url": "https://test.example.com",
+      "api_key": "test_key_456"
+    },
+    "prod": {
+      "base_url": "https://example.com",
+      "api_key": "prod_key_789"
+    }
+  }
+}
